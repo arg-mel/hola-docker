@@ -1,0 +1,8 @@
+$ docker ps -a
+CONTAINER ID   IMAGE     COMMAND                  CREATED         STATUS                       PORTS     NAMES
+5c113617bb8b   ubuntu    "bash -c 'cat /etc/o…"   5 seconds ago   Exited (127) 4 seconds ago             reto-ubuntu
+
+$ docker image ls ubuntu
+IMAGE           ID             DISK USAGE   CONTENT SIZE   EXTRA
+ubuntu:24.04    562111b88caa        141MB         30.9MB        
+ubuntu:latest   d66b366dac61        181MB         44.9MB   U    
