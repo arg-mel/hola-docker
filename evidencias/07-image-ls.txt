@@ -1,0 +1,25 @@
+$ docker image ls
+IMAGE                                  ID             DISK USAGE   CONTENT SIZE   EXTRA
+alpine:3.22                            49340b346798       13.4MB         4.22MB        
+clasificador-basura-api:latest         906a1c566c91        223MB           52MB   U    
+clasificador-basura-simulador:latest   21d50aff4eb8        194MB           49MB   U    
+clasificador-basura-web:latest         1ccd7adc7b4b       95.6MB         27.1MB   U    
+cv-vane:latest                         207b6f2ff1e3       1.18GB          234MB        
+cv-web:latest                          098054450399       1.19GB          237MB   U    
+debian:trixie                          3cda3ca472ce        209MB           53MB        
+golang:1.26-alpine                     ecb67f987aa1        357MB           69MB        
+hola-docker-web:latest                 afcb0245f1de        292MB         62.8MB   U    
+hola-node:latest                       145af4d0e5f5        238MB         62.3MB        
+hola-php:latest                        e6f72779153d        160MB         44.4MB        
+htdocs-web:latest                      9cc48b8ad385        774MB          181MB        
+mysql:8.0                              7dcddc01f13b       1.09GB          245MB        
+node:24-alpine                         116b800c3754        239MB         62.6MB        
+php:8.2-apache                         9982b4e2d8b6        781MB          189MB        
+php:8.4-cli-alpine                     d64c04fbee7a        160MB         44.7MB        
+postgres:16-alpine                     f2f98726820d        412MB          115MB   U    
+python:3.13-slim                       168d3a5d10f2        204MB         45.5MB        
+python:3.14-slim                       f57c4c23b985        206MB           46MB        
+python:3.9-slim                        2d97f6910b16        211MB         47.5MB        
+rockylinux/rockylinux:9                bb5755f96bec        280MB         67.5MB        
+ubuntu:24.04                           562111b88caa        141MB         30.9MB        
+ubuntu:latest                          d66b366dac61        181MB         44.9MB   U    

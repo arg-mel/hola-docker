@@ -1,0 +1,24 @@
+$ docker compose ps
+NAME                IMAGE             COMMAND                  SERVICE   CREATED         STATUS         PORTS
+hola-docker-web-1   hola-docker-web   "python manage.py ru…"   web       5 seconds ago   Up 5 seconds   0.0.0.0:8080->8000/tcp, [::]:8080->8000/tcp
+
+$ docker compose logs
+web-1  | Run 'python manage.py migrate' to apply them.
+web-1  | December 07, 2026 - 05:15:05
+web-1  | Django version 5.2.19, using settings 'config.settings'
+web-1  | Starting development server at http://127.0.0.1:8000/
+web-1  | Quit the server with CONTROL-C.
+web-1  | 
+web-1  | WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+web-1  | For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+
+$ curl -v http://127.0.0.1:8080/
+> User-Agent: curl/8.7.1
+> Accept: */*
+> 
+* Request completely sent off
+* Recv failure: Connection reset by peer
+* Closing connection
+
+# Desde dentro del contenedor:
+¡Hola desde Docker!

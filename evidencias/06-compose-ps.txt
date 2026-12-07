@@ -1,0 +1,3 @@
+$ docker compose ps
+NAME                IMAGE             COMMAND                  SERVICE   CREATED         STATUS         PORTS
+hola-docker-web-1   hola-docker-web   "python manage.py ru…"   web       5 seconds ago   Up 4 seconds   0.0.0.0:8080->8000/tcp, [::]:8080->8000/tcp

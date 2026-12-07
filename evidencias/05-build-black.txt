@@ -1,0 +1,95 @@
+$ docker compose up --build
+ Image hola-docker-web Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 526B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 342B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.13-slim-trixie
+#3 DONE 0.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 73B done
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 5.85kB done
+#5 DONE 0.0s
+
+#6 [1/5] FROM docker.io/library/python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7
+#6 resolve docker.io/library/python:3.13-slim-trixie@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /code
+#7 CACHED
+
+#8 [3/5] COPY ./requirements.txt .
+#8 DONE 0.0s
+
+#9 [4/5] RUN pip install -r requirements.txt
+#9 0.980 Collecting asgiref==3.13.0 (from -r requirements.txt (line 1))
+#9 1.129   Downloading asgiref-3.13.0-py3-none-any.whl.metadata (12 kB)
+#9 1.294 Collecting black==26.12.0 (from -r requirements.txt (line 2))
+#9 1.331   Downloading black-26.12.0-py3-none-any.whl.metadata (124 kB)
+#9 1.546 Collecting click==8.5.1 (from -r requirements.txt (line 3))
+#9 1.606   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#9 1.754 Collecting Django==5.2.19 (from -r requirements.txt (line 4))
+#9 1.831   Downloading django-5.2.19-py3-none-any.whl.metadata (4.1 kB)
+#9 1.925 Collecting mypy_extensions==1.2.0 (from -r requirements.txt (line 5))
+#9 1.958   Downloading mypy_extensions-1.2.0-py3-none-any.whl.metadata (1.1 kB)
+#9 2.011 Collecting packaging==26.4 (from -r requirements.txt (line 6))
+#9 2.045   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#9 2.114 Collecting pathspec==1.1.1 (from -r requirements.txt (line 7))
+#9 2.221   Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+#9 2.324 Collecting platformdirs==4.14.9 (from -r requirements.txt (line 8))
+#9 2.359   Downloading platformdirs-4.14.9-py3-none-any.whl.metadata (5.7 kB)
+#9 2.417 Collecting pytokens==0.4.1 (from -r requirements.txt (line 9))
+#9 2.452   Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (3.8 kB)
+#9 2.505 Collecting sqlparse==0.6.1 (from -r requirements.txt (line 10))
+#9 2.535   Downloading sqlparse-0.6.1-py3-none-any.whl.metadata (6.9 kB)
+#9 2.584 Downloading asgiref-3.13.0-py3-none-any.whl (27 kB)
+#9 2.636 Downloading black-26.12.0-py3-none-any.whl (257 kB)
+#9 3.040 Downloading pytokens-0.4.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (254 kB)
+#9 3.470 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#9 3.746 Downloading django-5.2.19-py3-none-any.whl (8.3 MB)
+#9 19.68    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 517.4 kB/s  0:00:15
+#9 19.78 Downloading mypy_extensions-1.2.0-py3-none-any.whl (5.1 kB)
+#9 20.14 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#9 21.93 Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+#9 22.61 Downloading platformdirs-4.14.9-py3-none-any.whl (94 kB)
+#9 23.77 Downloading sqlparse-0.6.1-py3-none-any.whl (51 kB)
+#9 24.68 Installing collected packages: sqlparse, pytokens, platformdirs, pathspec, packaging, mypy_extensions, click, asgiref, Django, black
+#9 25.88 
+#9 25.88 Successfully installed Django-5.2.19 asgiref-3.13.0 black-26.12.0 click-8.5.1 mypy_extensions-1.2.0 packaging-26.4 pathspec-1.1.1 platformdirs-4.14.9 pytokens-0.4.1 sqlparse-0.6.1
+#9 25.88 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#9 DONE 26.0s
+
+#10 [5/5] COPY . .
+#10 DONE 0.0s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 0.9s done
+#11 exporting manifest sha256:c6b8991c10b70ca09db81e1a4a60be6ac8f4710b98db77e6ff197afa01f24509 done
+#11 exporting config sha256:0d57e0391805a8a1188727aca7c4c9c4be2ff9ad3e02497ae4ae04a2e609cb1e done
+#11 exporting attestation manifest sha256:8959d0dd340fed9b690636c6911f5b6de96ea669edcaa210967d1caa3fb88e49 done
+#11 exporting manifest list sha256:011870393e3373ab6e021d50d2bd0dba4620cd1927314e43a896ff570866949c done
+#11 naming to docker.io/library/hola-docker-web:latest done
+#11 unpacking to docker.io/library/hola-docker-web:latest
+#11 unpacking to docker.io/library/hola-docker-web:latest 0.8s done
+#11 DONE 1.7s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image hola-docker-web Built 
+ Network hola-docker_default Creating 
+ Network hola-docker_default Creating 
+ Network hola-docker_default Created 
+ Network hola-docker_default Created 
+ Container hola-docker-web-1 Creating 
+ Container hola-docker-web-1 Created 
+ Container hola-docker-web-1 Starting 
+ Container hola-docker-web-1 Started 
